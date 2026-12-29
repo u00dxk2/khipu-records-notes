@@ -1,0 +1,57 @@
+kind,OKR_NUM,INVESTIGATOR_NUM,museum in khipu.db,MUSEUM_NUM in khipu.db,Collection Number in okr-kh-numbers.csv for this KH,KH whose registry number matches it (brackets and spaces ignored),that KH's Collection Number,KH difference
+differs by more than the final letter,KH0019,AS018,"University Museum, University of Pennsylvania",SA4034,CG852611-6382,KH0021,SA4034,2
+differs by more than the final letter,KH0193,UR1176,"Museum für Völkerkunde, Berlin",VA37859(A),VA63043,KH0194,VA37859(A),1
+differs by more than the final letter,KH0197,UR1180,"Museum für Völkerkunde, Berlin",VA66832,VA47126,KH0198,VA66832,1
+differs by more than the final letter,KH0273,UR041,"Peabody Museum, Harvard University",32.30.30/53(A),32.30.30/55,KH0274,32.30.30/53(A),1
+differs by more than the final letter,KH0349,UR113,"Museum for World Culture, Goteborg",1931.37.0001,1924.18.0001,KH0350,1931.37.0001,1
+differs by more than the final letter,KH0405,UR166,"American Museum of Natural History, NY","41.0/1550, B/3453A",B/8713,KH0406,"41.0/1550, B/3453A",1
+differs by more than the final letter,KH0437,UR199,"Ethnologisches Museum, Berlin, Germany",VA42597(A),VA42532,KH0438,VA42597(A),1
+differs by more than the final letter,KH0441,UR203,"Ethnologisches Museum, Berlin, Germany",VA47114c(A),VA42583,KH0442,VA47114c(A),1
+differs by more than the final letter,KH0447,UR209,"Ethnologisches Museum, Berlin, Germany",VA16141(A),VA16144,KH0448,VA16141(A),1
+differs by more than the final letter,KH0450,UR212,"Ethnologisches Museum, Berlin, Germany",VA42508(A),VA42513,KH0451,VA42508(A),1
+differs by more than the final letter,KH0463,UR226,"Ethnologisches Museum, Berlin, Germany",VA44677a(A),VA42551,KH0464,VA44677a(A),1
+differs by more than the final letter,KH0468,UR231,"Ethnologisches Museum, Berlin, Germany",VA63038(A),VA16135a & VA16135b,KH0469,VA63038(A),1
+differs by more than the final letter,KH0478,UR242,"Ethnologisches Museum, Berlin, Germany",VA42607(A),VA47094,KH0479,VA42607(A),1
+differs by more than the final letter,KH0535,HP003,Museo de Sitio de Pachacamac,MSP 1389/RN 43370,MSP 1386/ RN 43367,KH0536,MSP 1389/ RN 43370,1
+differs by more than the final letter,KH0558,HP026,Museo de Sitio de Pachacamac,MSP 1422/RN 43403,MSP 1421/ RN 43402,KH0559,MSP 1422/ RN 43403,1
+differs by more than the final letter,KH0567,HP037,"Museo Nacional de Historia, Archaeología y Antropología de Perú",MNAAHP 4202,MNAAHP 4134,KH0568,MNAAHP 4202,1
+differs by more than the final letter,KH0587,HP056,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",MNAAHP 30564,MNAAHP 29935,KH0588,MNAAHP 30564,1
+differs by more than the final letter,KH0589,QU01,Dallas Museum of Art,B376/T41299.23,B397/T41299.22,KH0590,B376/T41299.23,1
+differs by more than the final letter,KH0590,QU02,Dallas Museum of Art,B388/T41299.24,B376/T41299.23,KH0591,B388/T41299.24,1
+differs by more than the final letter,KH0591,QU03,Dallas Museum of Art,B378/T41299.25,B388/T41299.24,KH0592,B378/T41299.25,1
+differs by more than the final letter,KH0592,QU04,Dallas Museum of Art,B377/T41299.26,B378/T41299.25,KH0593,B377/T41299.26,1
+differs by more than the final letter,KH0593,QU05,Dallas Museum of Art,B384/T41299.27,B377/T41299.26,KH0594,B384/T41299.27,1
+differs by more than the final letter,KH0594,QU06,Dallas Museum of Art,B372/T41299.28,B384/T41299.27,KH0595,B372/T41299.28,1
+differs by more than the final letter,KH0595,QU07,Dallas Museum of Art,B367/T41299.29,B372/T41299.28,KH0596,B367/T41299.29,1
+differs by more than the final letter,KH0596,QU08,Dallas Museum of Art,B366/T41299.30,B367/T41299.29,KH0597,B366/T41299.30,1
+differs by more than the final letter,KH0597,QU09,Dallas Museum of Art,B374/T41299.31,B366/T41299.30,KH0598,B374/T41299.31,1
+differs by more than the final letter,KH0598,QU10,Dallas Museum of Art,B375/T41299.32,B374/T41299.31,KH0599,B375/T41299.32,1
+differs by more than the final letter,KH0599,QU11,Dallas Museum of Art,B391/T41299.20,B375/T41299.32,KH0600,B391/T41299.20,1
+differs by more than the final letter,KH0601,QU13,Dallas Museum of Art,B399/T41299.34,B369 / T41299.33.A-B,KH0602,B399/T41299.34,1
+differs by more than the final letter,KH0602,QU14,Dallas Museum of Art,B373/T41299.18,B399/T41299.34,KH0603,B373/T41299.18,1
+differs by more than the final letter,KH0603,QU15,Dallas Museum of Art,B383&B383A/T41299.35.A-B,B373/T41299.18,KH0604,B383 & B383A / T41299.35.A-B,1
+differs by more than the final letter,KH0604,QU16,Dallas Museum of Art,B395/T41299.36,B383 & B383A / T41299.35.A-B,KH0605,B395/T41299.36,1
+differs by more than the final letter,KH0605,QU17,Dallas Museum of Art,B382/T41299.37,B395/T41299.36,KH0606,B382/T41299.37,1
+differs by more than the final letter,KH0606,QU18,Dallas Museum of Art,B371/T41299.38,B382/T41299.37,KH0607,B371/T41299.38,1
+only the final letter differs,KH0148,AS132,"Museum für Völkerkunde, Berlin",VA24369 A,VA24369B,KH0149,VA24369A,1
+only the final letter differs,KH0149,AS133,"Museum für Völkerkunde, Berlin",VA24369 B,VA24369A,KH0148,VA24369B,-1
+only the final letter differs,KH0157,UR1141,"Museum für Völkerkunde, Berlin",VA47124A,VA47124B,KH0158,VA47124A,1
+only the final letter differs,KH0158,AS142,"Museum für Völkerkunde, Berlin",VA47124B,VA47124A,KH0157,VA47124B,-1
+only the final letter differs,KH0163,UR1147,"Museum für Völkerkunde, Berlin",VA44866A,VA44866C,KH0165,VA44866A,2
+only the final letter differs,KH0165,UR1149,"Museum für Völkerkunde, Berlin",VA44866C,VA44866A,KH0163,VA44866C,-2
+only the final letter differs,KH0176,AS160,"Museum für Völkerkunde, Berlin",VA16138 B,VA16138C,KH0175,VA16138B,-1
+only the final letter differs,KH0177,UR1161,"Museum für Völkerkunde, Berlin",VA47106A,VA47106C,KH0179,VA47106A,2
+only the final letter differs,KH0179,UR1162B,"Museum für Völkerkunde, Berlin",VA47106B,VA47106A,KH0178,VA47106B,-1
+only the final letter differs,KH0191,AS174,"Museum für Völkerkunde, Berlin",VA16145 B,VA16145(C),KH0190,VA16145(B),-1
+only the final letter differs,KH0194,AS177,"Museum für Völkerkunde, Berlin",VA37859(B),VA37859(A),KH0195,VA37859(B),1
+only the final letter differs,KH0438,UR200,"Ethnologisches Museum, Berlin, Germany",VA42597(B),VA42597(A),KH0439,VA42597(B),1
+only the final letter differs,KH0442,UR204,"Ethnologisches Museum, Berlin, Germany",VA47114c(B),VA47114c(A),KH0443,VA47114c(B),1
+only the final letter differs,KH0443,UR205,"Ethnologisches Museum, Berlin, Germany",VA47114c(C),VA47114c(B),KH0444,VA47114c(C),1
+only the final letter differs,KH0448,UR210,"Ethnologisches Museum, Berlin, Germany",VA16141(B),VA16141(A),KH0449,VA16141(B),1
+only the final letter differs,KH0451,UR213,"Ethnologisches Museum, Berlin, Germany",VA42508(B),VA42508(A),KH0452,VA42508(B),1
+only the final letter differs,KH0458,UR220,"Ethnologisches Museum, Berlin, Germany",VA47114b,VA47114a,KH0459,VA47114b,1
+only the final letter differs,KH0464,UR227,"Ethnologisches Museum, Berlin, Germany",VA44677a(B),VA44677a(A),KH0465,VA44677a(B),1
+only the final letter differs,KH0469,UR232,"Ethnologisches Museum, Berlin, Germany",VA63038(B),VA63038(A),KH0470,VA63038(B),1
+only the final letter differs,KH0479,UR243,"Ethnologisches Museum, Berlin, Germany",VA42607(B),VA42607(A),KH0480,VA42607(B),1
+only the final letter differs,KH0480,UR244,"Ethnologisches Museum, Berlin, Germany",VA42607(C),VA42607(B),KH0481,VA42607(C),1
+only the final letter differs,KH0481,UR245,"Ethnologisches Museum, Berlin, Germany",VA42607(D),VA42607(C),KH0482,VA42607(D),1
